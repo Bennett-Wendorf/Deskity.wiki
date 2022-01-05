@@ -35,9 +35,11 @@ You should get an `app_id` from this, which should also be added in `.secrets.to
     [To_Do_Widget]
         app_id = "<Your App Id Here>"
 ```
-### 1.6 Modify Settings
+### 1.6 Set up Spotify API
+See the [Set up Spotify API page](wiki/Set-up-Spotify-API) for instructions on this.
+### 1.7 Modify Settings
 Modify any other settings you would like in the `settings.toml` file. What is listed in that file already is also the default if that particular setting is not specified, with the exception of the `lists_to_use` setting, which defaults to an empty list.
-### 1.7 Run the app
+### 1.8 Run the app
 If pipenv was used:
 ```sh
     pipenv run python main.py
