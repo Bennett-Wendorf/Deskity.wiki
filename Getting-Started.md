@@ -23,7 +23,7 @@ Make a copy of the `TEMPLATE.secrets.toml` file and rename the copy to `.secrets
 ### 1.4 Set up OpenWeatherMap API Key
 See the [Set up OpenWeatherMap API page](Set-up-OpenWeatherMap-API) for instructions on this.
 ### 1.5 Set up Microsoft App ID
-See the [Set up Microsoft Graph API page](Set-up-Microsoft-Graph-API) for instructions on this.
+Most likely, you will not need to do anything here. My app id is included in the `MSALHelper.py` file, and should work for most Microsoft account. However, if you seem to be getting errors with Microsoft authentication, you can follow the steps [here](Set-up-Microsoft-Graph-API).
 ### 1.6 Set up Spotify API
 See the [Set up Spotify API page](Set-up-Spotify-API) for instructions on this.
 ### 1.7 Modify Settings
