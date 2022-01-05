@@ -1,5 +1,3 @@
-## Getting Started
-
 For now, there is no installer or prepackaged installation for this project. This will be coming in the future. For now, follow the installation instructions below.
 
 ### Installation
