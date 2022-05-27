@@ -13,6 +13,11 @@ For now, there is no installer or prepackaged installation for this project. Thi
 ### 1.3 Install dependencies
 If this option is used, it is recommended to also install `pyenv` to manage python versions that may be different from the one installed by your package manager. Please refer to the [Pyenv Github Page](https://github.com/pyenv/pyenv) for instructions installing.
 
+One some debian-based distributions, a few other dependencies are needed through the package manager. Run the following command to install them:
+```bash
+sudo apt install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev libportmidi-dev libswscale-dev libavformat-dev libavcodec-dev zlib1g-dev libgl1-mesa-devlibjpeg-dev
+```
+
 Use pipenv to install the requirements in a virtual environment
 ```sh
     pipenv install
