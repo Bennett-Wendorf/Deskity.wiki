@@ -1,0 +1,2 @@
+# libGL error: failed to load driver: swrast
+This is an error due to a missing driver that is required by newer versions of the `libstdc++.so.6` file with version of `gcc` >= v11. If compiling the build on a distribution with an older version (e.x. Raspian Bullseye), either a newer version of `gcc` must be installed or the library must be included from elsewhere. The best fix I have found so far is to get the `libstdc++.so.6` file from a distro that ships a newer version of gcc (i.e. Arch Linux ARM).
