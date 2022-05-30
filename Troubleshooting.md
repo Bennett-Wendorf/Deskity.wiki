@@ -28,3 +28,11 @@ Ensure that the latest version of `pipenv` is installed. Most Debian-based distr
 During this process you may also need to add the install location to your `PATH` variable, as the correct location is not always in the `PATH` on some distros. To do this, add `export PATH=/home/<username>/.local/bin/:$PATH` to your `.bashrc`, replacing the `<username>` with your username. After doing so, you will either need to close and reopen your terminal, or run `source ~/.bashrc`.
 
 If you run into this problem after having run the `pipenv install` command the first time, you may also need to rebuild the `pipenv` virtual environment so it can pick up the new version of `pipenv`. You can do so by first running `pipenv --rm` to remove the old virtual environment, then rerun the `pipenv install` command, which will automatically rebuild the virtual environment.
+
+# No web browser is opening for authentication
+The first time you start the app, a web browser should opne up to allow you to authenticae to Microsoft and Spotify. Please be patient, as this can take a while on weaker Raspberry Pi's. If after a few minutes, you still aren't getting a web browser, there could be an error. One common issue is that the `xdg-utils` package is not installed, so Python doesn't know how to open a web browser. On  Debian-based systems:
+```bash
+sudo apt install xdg-utils
+```
+After installing this, it is usually a good idea to reboot your computer.  
+If you are still having issues, feel free to open an [issue](https://github.com/Bennett-Wendorf/Kivy-Raspi-Desktop-App/issues).
