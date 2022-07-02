@@ -1,4 +1,4 @@
-Welcome to the Dark Side!
+Welcome to the Dark Side(bar)!
 
 - [[Home]]
 - [[Getting Started]]
