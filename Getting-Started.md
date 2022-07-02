@@ -4,11 +4,11 @@ For now, there is no installer or prepackaged installation for this project. Thi
 
 ### 1.1 Clone the repo
 ```sh
-   git clone https://github.com/Bennett-Wendorf/Kivy-Raspi-Desktop-App.git
+   git clone https://github.com/Bennett-Wendorf/Deskity.git
 ```
 ### 1.2 Change directory into the new repo
 ```sh
-   cd Kivy-Raspi-Desktop-App
+   cd Deskity
 ```
 ### 1.3 Install dependencies
 If this option is used, it is recommended to also install `pyenv` to manage python versions that may be different from the one installed by your package manager. Please refer to the [Pyenv Github Page](https://github.com/pyenv/pyenv) for instructions installing.
@@ -43,7 +43,7 @@ Modify any other settings you would like in the `settings.toml` file. What is li
 ### 2.1 Ensure a web browser is installed for authentication
 A web browser _must_ be installed for proper authentication to both Microsoft To Do and Spotify. Make sure that one is installed before trying to run the application. If you're looking for something basic and very lightweight, I highly recommend [Midori](https://github.com/midori-browser).  
 
-In addition, make sure you have a web browser set as default. Check out [this](https://github.com/Bennett-Wendorf/Kivy-Raspi-Desktop-App/wiki/Troubleshooting#no-web-browser-is-opening-for-authentication) page if you are having trouble with that.
+In addition, make sure you have a web browser set as default. Check out [this](https://github.com/Bennett-Wendorf/Deskity/wiki/Troubleshooting#no-web-browser-is-opening-for-authentication) page if you are having trouble with that.
 ### 2.2 Ensure the clock is set properly
 An incorrect time will cause issues with authenticating to Microsoft. By default on RaspiOS, the clock is set up with network time synchronization, so you should be OK there. On other distributions, refer to their documentation for this. Also check out [this](https://wiki.archlinux.org/title/System_time) great article on setting system time in Linux.
 ## 3 Run the app
