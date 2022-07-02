@@ -7,4 +7,5 @@ Welcome to the Dark Side(bar)!
   - [[Set up Spotify API]]
 - [[Troubleshooting]]
 - Dev:
+  - [[Dev: Building on Raspberry Pi OS]]
   - [[Dev: Building Troubleshooting]]
