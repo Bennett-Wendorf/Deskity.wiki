@@ -1,4 +1,4 @@
-Test Sidebar
+Welcome to the Dark Side!
 
 - [[Home]]
 - [[Getting Started]]
