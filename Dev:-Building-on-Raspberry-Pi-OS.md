@@ -41,6 +41,12 @@ export "$HOME/.local/bin:$PATH"
 git clone https://github.com/Bennett-Wendorf/deskity.git
 ```
 
+# Install the correct version of python
+While the `pipenv` program will run pyenv for you, I've found that it doesn't always work better and is generally easier to do ahead of time.
+```bash
+pyenv install <version specified in Pipfile>
+```
+
 # Install application dependencies and dev dependencies in a virtual environment
 ```bash
 cd ~/deskity
