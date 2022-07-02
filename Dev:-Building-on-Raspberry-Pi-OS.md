@@ -29,6 +29,8 @@ pip install pipenv
 ```
 
 # Ensure that `~/.local/bin` is a part of your `PATH`
+**Note: If `~/.local/bin` is already part of your `PATH`, this step can be skipped**
+
 If not, make sure to add it. This is distro-dependent, but on Raspberry Pi OS, you can add the following to your `~/.bashrc`
 ```bash
 export "$HOME/.local/bin:$PATH"
