@@ -43,6 +43,12 @@ git clone https://github.com/Bennett-Wendorf/deskity.git
 
 # Install the correct version of python
 While the `pipenv` program will run pyenv for you, I've found that it doesn't always work better and is generally easier to do ahead of time.
+
+**Note: On Debian-based distros at least, run the following command instead to ensure that running pyinstaller will work:**
+```bash
+env PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install <version specified in Pipfile>
+```
+
 ```bash
 pyenv install <version specified in Pipfile>
 ```
