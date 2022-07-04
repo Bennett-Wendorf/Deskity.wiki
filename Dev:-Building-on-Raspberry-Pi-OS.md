@@ -1,4 +1,4 @@
-# Install all runtime dependencies dependencies
+# Install all runtime dependencies
 ```bash
 sudo apt install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev libportmidi-dev libswscale-dev libavformat-dev libavcodec-dev zlib1g-dev libgl1-mesa-dev libjpeg-dev
 ```
