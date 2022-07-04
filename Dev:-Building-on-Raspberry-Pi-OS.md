@@ -49,6 +49,7 @@ While the `pipenv` program will run pyenv for you, I've found that it doesn't al
 env PYTHON_CONFIGURE_OPTS="--enable-shared" pyenv install <version specified in Pipfile>
 ```
 
+If you know shared libs are not needed:
 ```bash
 pyenv install <version specified in Pipfile>
 ```
