@@ -6,3 +6,4 @@ You may also need to recompile `gcc` from source. In that case, [this](https://i
 # Issues installing dependencies with errors similar to:
 - `ModuleNotFoundError: No module named 'pip._vendor.packaging'`
   - Update `pip` in the virtual environment by first running `pipenv shell`, then `python -m ensurepip --upgrade`
+  - Note: This can also cause errors similar to `Warning: Your dependencies could not be resolved. You likely have a mismatch in your sub-dependencies.`
