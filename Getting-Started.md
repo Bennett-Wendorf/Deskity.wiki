@@ -15,7 +15,7 @@ If this option is used, it is recommended to also install `pyenv` to manage pyth
 
 One some debian-based distributions, a few other dependencies are needed through the package manager. Run the following command to install them:
 ```bash
-sudo apt install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev libportmidi-dev libswscale-dev libavformat-dev libavcodec-dev zlib1g-dev libgl1-mesa-dev libjpeg-dev
+sudo apt install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev libportmidi-dev libswscale-dev libavformat-dev libavcodec-dev zlib1g-dev libgl1-mesa-dev libjpeg-dev python-dev python3-dev
 ```
 
 Use pipenv to install the requirements in a virtual environment
