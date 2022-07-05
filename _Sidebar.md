@@ -1,6 +1,6 @@
-## Welcome to the Dark Side(bar)!
+### Welcome to the Dark Side(bar)!
 
-## User
+### User
 - [[Home]]
 - [[Getting Started]]
   - [[Set up Microsoft Graph API]]
@@ -8,6 +8,6 @@
   - [[Set up Spotify API]]
 - [[Troubleshooting]]
 
-## Developer
+### Developer
   - [[Dev: Building on Raspberry Pi OS]]
   - [[Dev: Building Troubleshooting]]
