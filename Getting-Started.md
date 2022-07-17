@@ -3,7 +3,7 @@
 ## 1.1 Installation via Self-contained Executable
 
 ### 1.1.1 Download the Executable
-The executable can be obtained from the [releases](https://github.com/Bennett-Wendorf/Deskity/releases) page under Assets for a given release, or in the repository under the `distrib` directory. Go ahead and download the zip if applicable and extract it.
+The executable can be obtained from the [releases](https://github.com/Bennett-Wendorf/Deskity/releases) page under Assets for a given release, or in the repository under the `distrib` directory. Go ahead and download the zip(if applicable) and extract it.
 
 ## 1.2 Installation from Source
 
@@ -56,6 +56,18 @@ In addition, make sure you have a web browser set as default. Check out [this](h
 An incorrect time will cause issues with authenticating to Microsoft. By default on RaspiOS, the clock is set up with network time synchronization, so you should be OK there. On other distributions, refer to their documentation for this. Also check out [this](https://wiki.archlinux.org/title/System_time) great article on setting system time in Linux.
 
 # 4. Run the App
+
+Choose one of the options below depending on installation method:
+
+## 4.1 Installed via executable
+- Navigate to the directory where the zip was extracted
+- `cd` into the `Deskity-<architecture>-dir-<version>` directory (replace architecture with the version of the build you want, and version with the version you downloaded.)
+- Run the executable like
+    ```bash
+    ./Deskity <options>
+    ```
+ 
+## 4.2 Installed from source
 If pipenv was used:
 ```sh
     pipenv run python main.py
