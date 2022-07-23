@@ -13,7 +13,7 @@
         client_secret = "<Your secret here>"
 ```
 6. Open the settings menu for the app with the `Edit Settings` button
-7. Add a new redirect URI of `http://localhost:8888/callback`
+7. Add a new redirect URI of `http://localhost:8888/redirect`
 8. Make sure to scroll all the way to the bottom and click save before navigating away from the settings screen!
 
 For more information, you can check out [Spotify's article](https://developer.spotify.com/documentation/web-api/quick-start/).
